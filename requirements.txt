@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+diffusers
+transformers
+torch
+pillow
+pydantic
+accelerate
+pytest
